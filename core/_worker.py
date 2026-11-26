@@ -21,6 +21,8 @@ def _worker_loop(req_q: Any, resp_q: Any) -> None:
     """Persistent child-process loop handling symbolic SymPy jobs."""
     from sympy.calculus.util import singularities
 
+    resp_q.put(("ready", None))
+
     while True:
         try:
             task = req_q.get()
@@ -71,6 +73,13 @@ class _TimedSymPyWorker:
             daemon=True,
         )
         self._proc.start()
+        try:
+            status, _ = self._resp_q.get(timeout=15.0)
+            if status != "ready":
+                raise RuntimeError(f"Unexpected SymPy worker startup status: {status!r}")
+        except Exception:  # noqa: BLE001
+            self._cleanup_unlocked()
+            raise
 
     def _cleanup_unlocked(self) -> None:
         if self._proc is not None:
@@ -109,6 +118,11 @@ class _TimedSymPyWorker:
                 self._cleanup_unlocked()
                 return "error", str(exc)
 
+    def warm_up(self) -> None:
+        """Pre-start the child worker and complete SymPy imports."""
+        with self._lock:
+            self._ensure_started()
+
     def shutdown(self) -> None:
         with self._lock:
             if self._proc is not None and self._proc.is_alive() and self._req_q is not None:
@@ -122,6 +136,11 @@ class _TimedSymPyWorker:
 
 _WORKER = _TimedSymPyWorker()
 atexit.register(_WORKER.shutdown)
+
+
+def warm_up_worker() -> None:
+    """Pre-start the reusable SymPy worker process."""
+    _WORKER.warm_up()
 
 
 def run_timed_sympy(op: str, payload: tuple[Any, ...], timeout: float = 4.0) -> tuple[str, Any]:

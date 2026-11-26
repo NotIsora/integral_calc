@@ -190,6 +190,11 @@ def _collect_interior_splits(
     for target in targets:
         if not target.free_symbols:
             continue
+        try:
+            if not sympy.trigsimp(target).free_symbols:
+                continue
+        except Exception:
+            pass
         roots, _, _ = find_real_roots(
             target,
             search_range=(lo_f, hi_f),

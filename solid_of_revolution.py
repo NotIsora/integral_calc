@@ -76,6 +76,10 @@ def _run_worker_stdio() -> None:
     """Persistent child-process loop handling timed SymPy jobs over stdio."""
     from sympy.calculus.util import singularities
 
+    ready_encoded = base64.b64encode(pickle.dumps(("ready", None))).decode("ascii")
+    sys.stdout.write(ready_encoded + "\n")
+    sys.stdout.flush()
+
     for raw_line in sys.stdin:
         line = raw_line.strip()
         if not line:
@@ -158,6 +162,13 @@ class _TimedSymPyWorker:
             daemon=True,
         )
         self._reader_thread.start()
+        try:
+            status, _ = self._resp_q.get(timeout=15.0)
+            if status != "ready":
+                raise RuntimeError(f"Unexpected SymPy worker startup status: {status!r}")
+        except Exception:  # noqa: BLE001
+            self._cleanup_unlocked()
+            raise
 
     def _cleanup_unlocked(self) -> None:
         if self._proc is not None:
@@ -580,6 +591,17 @@ def _unpack_finite_set(sol_set: sympy.Set) -> list[sympy.Expr] | None:
     return None
 
 
+def _has_infinite_solutions(sol_set: sympy.Set) -> bool:
+    """Return True when ``sol_set`` provably represents infinitely many real solutions."""
+    if sol_set is sympy.S.Reals or isinstance(sol_set, sympy.ImageSet):
+        return True
+    if isinstance(sol_set, sympy.Interval):
+        return sol_set.start != sol_set.end
+    if isinstance(sol_set, sympy.Union):
+        return any(_has_infinite_solutions(arg) for arg in sol_set.args)
+    return False
+
+
 def _deduplicate_roots(roots: list[sympy.Expr], tol: float = 1e-6) -> list[sympy.Expr]:
     valued: list[tuple[float, sympy.Expr]] = []
     for r in roots:
@@ -654,6 +676,8 @@ def _find_roots_numerically(
     candidates: list[float] = []
 
     finite_mask = np.isfinite(ys)
+    if np.any(finite_mask) and np.all(np.abs(ys[finite_mask]) < 1e-11):
+        return []
     near_zero_idx = np.where(finite_mask & (np.abs(ys) < 1e-9))[0]
     for idx in near_zero_idx:
         candidates.append(float(xs[idx]))
@@ -687,6 +711,7 @@ def _find_roots_numerically(
             and abs_y[i] < 1e-2
             and abs_y[i] <= abs_y[i - 1]
             and abs_y[i] <= abs_y[i + 1]
+            and (abs_y[i] < abs_y[i - 1] or abs_y[i] < abs_y[i + 1])
         ):
             try:
                 res = optimize.minimize_scalar(
@@ -737,6 +762,13 @@ def find_real_roots(
     status, sol_set = _run_timed_sympy("solveset", (expr, X_SYMBOL, domain), timeout=timeout)
 
     if status == "ok" and sol_set is not None:
+        if restrict_to is None and _has_infinite_solutions(sol_set):
+            raise InsufficientIntersectionsError(
+                "f(x) and g(x) have infinitely many intersections over the real line; "
+                "no unique finite enclosed region exists. Please supply explicit bounds [a, b]."
+            )
+        if restrict_to is not None and isinstance(sol_set, sympy.Interval):
+            return [], False, warnings
         raw_roots = _unpack_finite_set(sol_set)
         if raw_roots is not None:
             eval_scalar, _ = make_real_evaluators(expr)
@@ -1013,6 +1045,11 @@ def _collect_interior_splits(
     for target in targets:
         if not target.free_symbols:
             continue
+        try:
+            if not sympy.trigsimp(target).free_symbols:
+                continue
+        except Exception:  # noqa: BLE001
+            pass
         roots, _, _ = find_real_roots(
             target,
             search_range=(lo_f, hi_f),

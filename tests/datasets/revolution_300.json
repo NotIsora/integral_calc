@@ -1,0 +1,6409 @@
+[
+  {
+    "id": "G1_001",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x + 1",
+    "g_latex": "x^2 + 2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "82*pi/5",
+    "expected_numeric": 51.522119518872614,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Seed 1.1"
+  },
+  {
+    "id": "G1_002",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "3",
+    "g_latex": "0",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "36*pi",
+    "expected_numeric": 113.09733552923255,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Cylinder"
+  },
+  {
+    "id": "G1_003",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "4",
+    "g_latex": "2",
+    "a": "1",
+    "b": "5",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "48*pi",
+    "expected_numeric": 150.79644737231007,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Hollow cylinder"
+  },
+  {
+    "id": "G1_004",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x + 1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "21*pi",
+    "expected_numeric": 65.97344572538566,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Frustum of cone"
+  },
+  {
+    "id": "G1_005",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "2x + 1",
+    "g_latex": "x",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "18*pi",
+    "expected_numeric": 56.54866776461627,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Linear washer"
+  },
+  {
+    "id": "G1_006",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^2 + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "176*pi/15",
+    "expected_numeric": 36.86135380212024,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Parabola washer"
+  },
+  {
+    "id": "G1_007",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^2 + 2",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "26*pi/5",
+    "expected_numeric": 16.336281798666924,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Quadratic above line"
+  },
+  {
+    "id": "G1_008",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^3 + 1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "23*pi/14",
+    "expected_numeric": 5.161187930897517,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Cubic disk"
+  },
+  {
+    "id": "G1_009",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^3 + 2",
+    "g_latex": "x + 1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "59*pi/21",
+    "expected_numeric": 8.82637936008561,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Cubic washer"
+  },
+  {
+    "id": "G1_010",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^4 + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "23*pi/45",
+    "expected_numeric": 1.6057029118347828,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Quartic washer"
+  },
+  {
+    "id": "G1_011",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^5 + 1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "47*pi/33",
+    "expected_numeric": 4.474389536930918,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Quintic disk"
+  },
+  {
+    "id": "G1_012",
+    "category": "1.1_ox_polynomial",
+    "f_latex": "x^2 + x + 1",
+    "g_latex": "x",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "61*pi/15",
+    "expected_numeric": 12.775810124598493,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "polynomial"
+    ],
+    "notes": "Quadratic vs linear"
+  },
+  {
+    "id": "G1_013",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{4 - x^2}",
+    "g_latex": "1",
+    "a": "-\\sqrt{3}",
+    "b": "\\sqrt{3}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "4*sqrt(3)*pi",
+    "expected_numeric": 21.765592370810616,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Seed 1.2 napkin ring"
+  },
+  {
+    "id": "G1_014",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.132741228718345,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Paraboloid disk"
+  },
+  {
+    "id": "G1_015",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{9 - x^2}",
+    "g_latex": "0",
+    "a": "-3",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "36*pi",
+    "expected_numeric": 113.09733552923255,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Sphere R=3"
+  },
+  {
+    "id": "G1_016",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{9 - x^2}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "28*pi/3",
+    "expected_numeric": 29.321531433504738,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Spherical cap"
+  },
+  {
+    "id": "G1_017",
+    "category": "1.2_ox_radical",
+    "f_latex": "x^{1/3}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi/5",
+    "expected_numeric": 1.8849555921538756,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Cube root"
+  },
+  {
+    "id": "G1_018",
+    "category": "1.2_ox_radical",
+    "f_latex": "x^{3/2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "4*pi",
+    "expected_numeric": 12.566370614359174,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Power 3/2"
+  },
+  {
+    "id": "G1_019",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{x^2 + 1}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "9*pi",
+    "expected_numeric": 28.274333882308138,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Hyperboloid washer"
+  },
+  {
+    "id": "G1_020",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{x + 2}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "4*pi",
+    "expected_numeric": 12.566370614359172,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Shifted sqrt"
+  },
+  {
+    "id": "G1_021",
+    "category": "1.2_ox_radical",
+    "f_latex": "2\\sqrt{x}",
+    "g_latex": "\\sqrt{x}",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "6*pi",
+    "expected_numeric": 18.84955592153876,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Scaled sqrts"
+  },
+  {
+    "id": "G1_022",
+    "category": "1.2_ox_radical",
+    "f_latex": "\\sqrt{16 - x^2}",
+    "g_latex": "2",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "128*pi/3",
+    "expected_numeric": 134.0412865531645,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "radical"
+    ],
+    "notes": "Sphere minus cylinder"
+  },
+  {
+    "id": "G1_023",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\sec(x)",
+    "g_latex": "1",
+    "a": "0",
+    "b": "\\frac{\\pi}{4}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi*(1 - pi/4)",
+    "expected_numeric": 0.6741915533174535,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Seed 1.3 secant"
+  },
+  {
+    "id": "G1_024",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi**2/2",
+    "expected_numeric": 4.934802200544679,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Sine arch"
+  },
+  {
+    "id": "G1_025",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi**2/4",
+    "expected_numeric": 2.4674011002723395,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Cosine quarter"
+  },
+  {
+    "id": "G1_026",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\tan(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{4}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(1 - pi/4)",
+    "expected_numeric": 0.6741915533174536,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Tangent disk"
+  },
+  {
+    "id": "G1_027",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\sin^2(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2/8",
+    "expected_numeric": 3.7011016504085097,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Sine squared"
+  },
+  {
+    "id": "G1_028",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\cos^2(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2/16",
+    "expected_numeric": 1.8505508252042546,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Cosine squared"
+  },
+  {
+    "id": "G1_029",
+    "category": "1.3_ox_trig",
+    "f_latex": "2 + \\sin(x)",
+    "g_latex": "1",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi*(8 + 7*pi/2)",
+    "expected_numeric": 59.6763566325311,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Shifted sine washer"
+  },
+  {
+    "id": "G1_030",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\arctan(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.7705736268748568,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Arctan disk"
+  },
+  {
+    "id": "G1_031",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\arcsin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(-2 + pi**2/4)",
+    "expected_numeric": 1.4683838628953674,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Arcsin disk"
+  },
+  {
+    "id": "G1_032",
+    "category": "1.3_ox_trig",
+    "f_latex": "\\arccos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.5864190939097726,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "Arccos disk"
+  },
+  {
+    "id": "G1_033",
+    "category": "1.3_ox_trig",
+    "f_latex": "1 + \\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2/2",
+    "expected_numeric": 14.804406601634037,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "trig"
+    ],
+    "notes": "1+cos arch"
+  },
+  {
+    "id": "G1_034",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "\\cosh(x)",
+    "g_latex": "\\sinh(x)",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi",
+    "expected_numeric": 3.141592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Seed 1.4 hyperbolic identity"
+  },
+  {
+    "id": "G1_035",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "e^x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(-1 + exp(2))/2",
+    "expected_numeric": 10.035905851886797,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Exponential disk"
+  },
+  {
+    "id": "G1_036",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(1 - exp(-4))/2",
+    "expected_numeric": 1.5420261885055713,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Decaying exp"
+  },
+  {
+    "id": "G1_037",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "2^x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi*(-2 + 15/(2*log(2)))",
+    "expected_numeric": 27.709515756524365,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Base 2 exp"
+  },
+  {
+    "id": "G1_038",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "\\cosh(x)",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 8.83865166003373,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Catenary solid"
+  },
+  {
+    "id": "G1_039",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "\\sinh(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 18.291858192302783,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Sinh disk"
+  },
+  {
+    "id": "G1_040",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "e^x",
+    "g_latex": "e^{-x}",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 8.67769369088572,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Exp washer"
+  },
+  {
+    "id": "G1_041",
+    "category": "1.4_ox_exp_hyp",
+    "f_latex": "\\tanh(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(2 - tanh(2))",
+    "expected_numeric": 3.2546033437554547,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "exp_hyp"
+    ],
+    "notes": "Tanh disk"
+  },
+  {
+    "id": "G1_042",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\ln(x)",
+    "g_latex": "\\frac{1}{x}",
+    "a": "e",
+    "b": "e^2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 37.156515473849915,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Seed 1.5 ln vs 1/x"
+  },
+  {
+    "id": "G1_043",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(-2 + E)",
+    "expected_numeric": 2.25654891549398,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Ln disk"
+  },
+  {
+    "id": "G1_044",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi/3",
+    "expected_numeric": 2.0943951023931953,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Gabriel finite"
+  },
+  {
+    "id": "G1_045",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{1}{1+x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(1/2 + pi/4)/2",
+    "expected_numeric": 2.0190987135336176,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Lorentzian"
+  },
+  {
+    "id": "G1_046",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{1}{\\sqrt{1-x^2}}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{1}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*log(3)/2",
+    "expected_numeric": 1.725696147611601,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "1/sqrt(1-x^2)"
+  },
+  {
+    "id": "G1_047",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{1}{x+1}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi/3",
+    "expected_numeric": 2.0943951023931953,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Shifted reciprocal"
+  },
+  {
+    "id": "G1_048",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "\\frac{1}{x^2}",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "5*pi/24",
+    "expected_numeric": 0.6544984694978736,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Rational washer"
+  },
+  {
+    "id": "G1_049",
+    "category": "1.5_ox_log_rat",
+    "f_latex": "\\frac{x}{x^2+1}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(-2 + 5*atan(2))/10",
+    "expected_numeric": 1.1107866084086782,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "log_rat"
+    ],
+    "notes": "Rational peak"
+  },
+  {
+    "id": "G1_050",
+    "category": "1.6_ox_mixed",
+    "f_latex": "x e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.5983922645168331,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "IBP x*exp(-x)"
+  },
+  {
+    "id": "G1_051",
+    "category": "1.6_ox_mixed",
+    "f_latex": "x \\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 13.76744740539473,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "IBP x*sin(x)"
+  },
+  {
+    "id": "G1_052",
+    "category": "1.6_ox_mixed",
+    "f_latex": "e^x \\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{4}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.489112905016559,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "IBP exp*cos"
+  },
+  {
+    "id": "G1_053",
+    "category": "1.6_ox_mixed",
+    "f_latex": "|x| + 1",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "14*pi/3",
+    "expected_numeric": 14.660765716752367,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "Abs + 1"
+  },
+  {
+    "id": "G1_054",
+    "category": "1.6_ox_mixed",
+    "f_latex": "x \\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 11.452581144417957,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "IBP x*ln(x)"
+  },
+  {
+    "id": "G1_055",
+    "category": "1.6_ox_mixed",
+    "f_latex": "\\sqrt{x} e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.46652191470672105,
+    "timeout_sec": 5.0,
+    "tags": [
+      "ox",
+      "mixed"
+    ],
+    "notes": "Mixed sqrt*exp"
+  },
+  {
+    "id": "G2_001",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "x + 1",
+    "g_latex": "x^2 + 2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "20*pi/3",
+    "expected_numeric": 20.943951023931955,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Seed 2.1"
+  },
+  {
+    "id": "G2_002",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.13274122871835,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Paraboloid shell"
+  },
+  {
+    "id": "G2_003",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "128*pi/5",
+    "expected_numeric": 80.42477193189869,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Sqrt shell"
+  },
+  {
+    "id": "G2_004",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi**2",
+    "expected_numeric": 19.739208802178716,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Sine shell"
+  },
+  {
+    "id": "G2_005",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi*(-1 + pi/2)",
+    "expected_numeric": 3.5864190939097718,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Cosine shell"
+  },
+  {
+    "id": "G2_006",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "e^{-x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*(1 - exp(-1))",
+    "expected_numeric": 1.9858653037988712,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Gaussian shell"
+  },
+  {
+    "id": "G2_007",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi*(1 - 2*exp(-1))",
+    "expected_numeric": 1.6602759080158997,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Exp shell"
+  },
+  {
+    "id": "G2_008",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\ln(x + 1)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948966,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Ln(x+1) shell"
+  },
+  {
+    "id": "G2_009",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\frac{1}{1+x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*log(2)",
+    "expected_numeric": 2.1775860903036017,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Lorentzian shell"
+  },
+  {
+    "id": "G2_010",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "4*pi",
+    "expected_numeric": 12.566370614359172,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "1/x shell"
+  },
+  {
+    "id": "G2_011",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "x^2",
+    "g_latex": "x^3",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/10",
+    "expected_numeric": 0.3141592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "x^2 vs x^3 shell"
+  },
+  {
+    "id": "G2_012",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\sqrt{1-x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi/3",
+    "expected_numeric": 2.0943951023931997,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Hemisphere shell"
+  },
+  {
+    "id": "G2_013",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "3",
+    "g_latex": "1",
+    "a": "1",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "30*pi",
+    "expected_numeric": 94.24777960769379,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Cylindrical tube shell"
+  },
+  {
+    "id": "G2_014",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "x^2 + 1",
+    "g_latex": "x",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "20*pi/3",
+    "expected_numeric": 20.943951023931955,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Quadratic vs linear shell"
+  },
+  {
+    "id": "G2_015",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\arctan(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*(-1 + pi/2)",
+    "expected_numeric": 1.793209546954886,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Arctan shell"
+  },
+  {
+    "id": "G2_016",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "\\cosh(x)",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.8301379540079499,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "Cosh - 1 shell"
+  },
+  {
+    "id": "G2_017",
+    "category": "2.1_oy_shell_pos",
+    "f_latex": "e^{x}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi",
+    "expected_numeric": 3.141592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "shell"
+    ],
+    "notes": "e^x - 1 shell"
+  },
+  {
+    "id": "G2_018",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "-1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "15*pi/2",
+    "expected_numeric": 23.561944901923454,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Seed 2.2 left x<=0"
+  },
+  {
+    "id": "G2_019",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.13274122871835,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Symmetric left paraboloid"
+  },
+  {
+    "id": "G2_020",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "-x",
+    "g_latex": "0",
+    "a": "-3",
+    "b": "-1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "52*pi/3",
+    "expected_numeric": 54.454272662223076,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Linear left"
+  },
+  {
+    "id": "G2_021",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "e^x",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.732175317653769,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Exp on [-2, 0]"
+  },
+  {
+    "id": "G2_022",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "-\\frac{\\pi}{2}",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi*(-1 + pi/2)",
+    "expected_numeric": 3.5864190939097718,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Cos on [-pi/2, 0]"
+  },
+  {
+    "id": "G2_023",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "x^2 + 1",
+    "g_latex": "1",
+    "a": "-2",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.13274122871835,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Parabola left"
+  },
+  {
+    "id": "G2_024",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "5",
+    "g_latex": "2",
+    "a": "-3",
+    "b": "-1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "24*pi",
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Tube left"
+  },
+  {
+    "id": "G2_025",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "\\frac{1}{1+x^2}",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*log(2)",
+    "expected_numeric": 2.1775860903036017,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Lorentzian left"
+  },
+  {
+    "id": "G2_026",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "e^{-x^2}",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*(1 - exp(-1))",
+    "expected_numeric": 1.9858653037988712,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Gaussian left"
+  },
+  {
+    "id": "G2_027",
+    "category": "2.2_oy_shell_neg_x",
+    "f_latex": "-x^3",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "-1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "62*pi/5",
+    "expected_numeric": 38.955748904513435,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "left_x"
+    ],
+    "notes": "Cubic left"
+  },
+  {
+    "id": "G2_028",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/6",
+    "expected_numeric": 0.5235987755982988,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "x vs x^2"
+  },
+  {
+    "id": "G2_029",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "3*pi/10",
+    "expected_numeric": 0.9424777960769383,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "sqrt(x) vs x^2"
+  },
+  {
+    "id": "G2_030",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "e^x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi",
+    "expected_numeric": 3.141592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "e^x vs 1"
+  },
+  {
+    "id": "G2_031",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi*(1 + exp(2))/2",
+    "expected_numeric": 13.177498505476585,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "ln(x) vs 0"
+  },
+  {
+    "id": "G2_032",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "2x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi/3",
+    "expected_numeric": 8.377580409572781,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "2x vs x^2"
+  },
+  {
+    "id": "G2_033",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi/15",
+    "expected_numeric": 0.41887902047863895,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "sqrt(x) vs x"
+  },
+  {
+    "id": "G2_034",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "x^3",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "4*pi/15",
+    "expected_numeric": 0.8377580409572782,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "x^3 vs x"
+  },
+  {
+    "id": "G2_035",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "3x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "27*pi/2",
+    "expected_numeric": 42.41150082346221,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "3x vs x^2"
+  },
+  {
+    "id": "G2_036",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "x^2 + 1",
+    "g_latex": "5",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.13274122871835,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "Paraboloid cup"
+  },
+  {
+    "id": "G2_037",
+    "category": "2.3_oy_shell_vs_washer_dy",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "1",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.141592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "cross_check"
+    ],
+    "notes": "1/x vs 1 on [1,2]"
+  },
+  {
+    "id": "G2_038",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-x^2 - 1",
+    "g_latex": "-x - 3",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.755160819145566,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Seed 2.4"
+  },
+  {
+    "id": "G2_039",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-1",
+    "g_latex": "-3",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.132741228718345,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative cylinder"
+  },
+  {
+    "id": "G2_040",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-x - 1",
+    "g_latex": "-x - 4",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "24*pi",
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Parallel negative lines"
+  },
+  {
+    "id": "G2_041",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-\\sqrt{x}",
+    "g_latex": "-2",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 20.106192982974676,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative sqrt"
+  },
+  {
+    "id": "G2_042",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-e^x",
+    "g_latex": "-e^2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 40.14362340754719,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative exp"
+  },
+  {
+    "id": "G2_043",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-\\cos(x) - 2",
+    "g_latex": "-4",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 11.916719246240136,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative cos"
+  },
+  {
+    "id": "G2_044",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-x^2 - 2",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.712388980384691,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative quad vs -1"
+  },
+  {
+    "id": "G2_045",
+    "category": "2.4_oy_both_negative",
+    "f_latex": "-x^3 - 1",
+    "g_latex": "-5",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.635493614336983,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oy",
+      "negative_y"
+    ],
+    "notes": "Negative cubic"
+  },
+  {
+    "id": "G3_001",
+    "category": "3.1_horiz_below",
+    "f_latex": "x^2 + 3",
+    "g_latex": "2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 14.241886696273728,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Seed 3.1"
+  },
+  {
+    "id": "G3_002",
+    "category": "3.1_horiz_below",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "7*pi/15",
+    "expected_numeric": 1.4660765716752369,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "x vs x^2 around y=-1"
+  },
+  {
+    "id": "G3_003",
+    "category": "3.1_horiz_below",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "4*pi/5",
+    "expected_numeric": 2.5132741228718354,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "x vs x^2 around y=-2"
+  },
+  {
+    "id": "G3_004",
+    "category": "3.1_horiz_below",
+    "f_latex": "\\sin(x) + 2",
+    "g_latex": "2",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi*(pi/2 + 4)",
+    "expected_numeric": 17.50117281490385,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Shifted sine"
+  },
+  {
+    "id": "G3_005",
+    "category": "3.1_horiz_below",
+    "f_latex": "\\sqrt{x} + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "y=-1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "88*pi/3",
+    "expected_numeric": 92.1533845053006,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Sqrt around y=-1"
+  },
+  {
+    "id": "G3_006",
+    "category": "3.1_horiz_below",
+    "f_latex": "e^x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 11.407411029284964,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Exp around y=-1"
+  },
+  {
+    "id": "G3_007",
+    "category": "3.1_horiz_below",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=-2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 241.2743157956961,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Parabola around y=-2"
+  },
+  {
+    "id": "G3_008",
+    "category": "3.1_horiz_below",
+    "f_latex": "5",
+    "g_latex": "3",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "24*pi",
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Hollow tube around y=1"
+  },
+  {
+    "id": "G3_009",
+    "category": "3.1_horiz_below",
+    "f_latex": "x + 3",
+    "g_latex": "2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 52.35987755982988,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Triangle above y=1"
+  },
+  {
+    "id": "G3_010",
+    "category": "3.1_horiz_below",
+    "f_latex": "\\cosh(x)",
+    "g_latex": "1",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.757109484260262,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Cosh around y=-1"
+  },
+  {
+    "id": "G3_011",
+    "category": "3.1_horiz_below",
+    "f_latex": "\\frac{1}{x} + 2",
+    "g_latex": "2",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.9259685074021,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "1/x+2 around y=1"
+  },
+  {
+    "id": "G3_012",
+    "category": "3.1_horiz_below",
+    "f_latex": "x^2 + 2",
+    "g_latex": "2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0.5",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 45.23893421169302,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_below"
+    ],
+    "notes": "Float c=0.5"
+  },
+  {
+    "id": "G3_013",
+    "category": "3.2_horiz_above",
+    "f_latex": "x^2",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "8*pi/15",
+    "expected_numeric": 1.675516081914556,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Seed 3.2"
+  },
+  {
+    "id": "G3_014",
+    "category": "3.2_horiz_above",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "7*pi/15",
+    "expected_numeric": 1.466076571675237,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Disk complement around y=1"
+  },
+  {
+    "id": "G3_015",
+    "category": "3.2_horiz_above",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "31*pi/30",
+    "expected_numeric": 3.2463124087094517,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Sqrt vs x^2 around y=2"
+  },
+  {
+    "id": "G3_016",
+    "category": "3.2_horiz_above",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "pi*(8 - pi/2)",
+    "expected_numeric": 20.197939028173668,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Sine around y=2"
+  },
+  {
+    "id": "G3_017",
+    "category": "3.2_horiz_above",
+    "f_latex": "e^x",
+    "g_latex": "x + 2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=4",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 9.785872898277113,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Exp below y=4"
+  },
+  {
+    "id": "G3_018",
+    "category": "3.2_horiz_above",
+    "f_latex": "1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=3",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "15*pi",
+    "expected_numeric": 47.12388980384689,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Rect below y=3"
+  },
+  {
+    "id": "G3_019",
+    "category": "3.2_horiz_above",
+    "f_latex": "-x^2",
+    "g_latex": "-1",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 13.40412865531645,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Neg region below y=1"
+  },
+  {
+    "id": "G3_020",
+    "category": "3.2_horiz_above",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 10.30982169886519,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Ln below y=2"
+  },
+  {
+    "id": "G3_021",
+    "category": "3.2_horiz_above",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=3",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.38215482126642,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Cos below y=3"
+  },
+  {
+    "id": "G3_022",
+    "category": "3.2_horiz_above",
+    "f_latex": "x^3",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.8676779709914669,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Cubic vs quad below y=2"
+  },
+  {
+    "id": "G3_023",
+    "category": "3.2_horiz_above",
+    "f_latex": "\\frac{1}{1+x^2}",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=2",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 15.70101137511148,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "horiz_above"
+    ],
+    "notes": "Lorentzian below y=2"
+  },
+  {
+    "id": "G3_024",
+    "category": "3.3_vert_left",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "29*pi/30",
+    "expected_numeric": 3.0368728984701323,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Seed 3.3"
+  },
+  {
+    "id": "G3_025",
+    "category": "3.3_vert_left",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948966,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "x vs x^2 around x=-1"
+  },
+  {
+    "id": "G3_026",
+    "category": "3.3_vert_left",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=-2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "5*pi/6",
+    "expected_numeric": 2.6179938779914944,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "x vs x^2 around x=-2"
+  },
+  {
+    "id": "G3_027",
+    "category": "3.3_vert_left",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "56*pi/3",
+    "expected_numeric": 58.64306286700948,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Parabola around x=-1"
+  },
+  {
+    "id": "G3_028",
+    "category": "3.3_vert_left",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi*(2 + pi)",
+    "expected_numeric": 32.30557941653789,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Sine around x=-1"
+  },
+  {
+    "id": "G3_029",
+    "category": "3.3_vert_left",
+    "f_latex": "e^x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=-2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 12.167788315565714,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Exp around x=-2"
+  },
+  {
+    "id": "G3_030",
+    "category": "3.3_vert_left",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "x=0.5",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 10.035905851886795,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Ln around x=0.5"
+  },
+  {
+    "id": "G3_031",
+    "category": "3.3_vert_left",
+    "f_latex": "3",
+    "g_latex": "1",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "24*pi",
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Rect around x=-1"
+  },
+  {
+    "id": "G3_032",
+    "category": "3.3_vert_left",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 113.9350935701898,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Sqrt around x=-1"
+  },
+  {
+    "id": "G3_033",
+    "category": "3.3_vert_left",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=-1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 19.469155204805578,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "1/x around x=-1"
+  },
+  {
+    "id": "G3_034",
+    "category": "3.3_vert_left",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0.5",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.231562043547264,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_left"
+    ],
+    "notes": "Parabola around x=0.5"
+  },
+  {
+    "id": "G3_035",
+    "category": "3.4_vert_right",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "31*pi/30",
+    "expected_numeric": 3.246312408709452,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Seed 3.4"
+  },
+  {
+    "id": "G3_036",
+    "category": "3.4_vert_right",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/6",
+    "expected_numeric": 0.5235987755982988,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "x vs x^2 around x=1"
+  },
+  {
+    "id": "G3_037",
+    "category": "3.4_vert_right",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948966,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "x vs x^2 around x=2"
+  },
+  {
+    "id": "G3_038",
+    "category": "3.4_vert_right",
+    "f_latex": "x^2",
+    "g_latex": "4",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=3",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "24*pi",
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Quad vs 4 around x=3"
+  },
+  {
+    "id": "G3_039",
+    "category": "3.4_vert_right",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "x=4",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "2*pi*(8 - pi)",
+    "expected_numeric": 30.52627365525797,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Sine around x=4"
+  },
+  {
+    "id": "G3_040",
+    "category": "3.4_vert_right",
+    "f_latex": "e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Exp around x=2"
+  },
+  {
+    "id": "G3_041",
+    "category": "3.4_vert_right",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "x=3",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.672057416062169,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Ln around x=3"
+  },
+  {
+    "id": "G3_042",
+    "category": "3.4_vert_right",
+    "f_latex": "3",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=5",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "32*pi",
+    "expected_numeric": 100.53096491487338,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Rect around x=5"
+  },
+  {
+    "id": "G3_043",
+    "category": "3.4_vert_right",
+    "f_latex": "1 - x^2",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.755160819145562,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Arch around x=2"
+  },
+  {
+    "id": "G3_044",
+    "category": "3.4_vert_right",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "x=2",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 8.9799515204494,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Cos around x=2"
+  },
+  {
+    "id": "G3_045",
+    "category": "3.4_vert_right",
+    "f_latex": "\\frac{1}{1+x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=3",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 12.626820511330434,
+    "timeout_sec": 5.0,
+    "tags": [
+      "shifted",
+      "vert_right"
+    ],
+    "notes": "Lorentzian around x=3"
+  },
+  {
+    "id": "G4_001",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\sin(x)",
+    "g_latex": "\\cos(x)",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.1415926535897922,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Signed-zero trap sin vs cos"
+  },
+  {
+    "id": "G4_002",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "e^x",
+    "g_latex": "e^{-x}",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 17.35538738177144,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Signed-zero trap exp vs exp(-x)"
+  },
+  {
+    "id": "G4_003",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Signed-zero trap x vs 1"
+  },
+  {
+    "id": "G4_004",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "x^2",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 18.84955592153876,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "x^2 vs 1 crossing at 1"
+  },
+  {
+    "id": "G4_005",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 15.707963267948966,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "sqrt(x) vs 1 crossing at 1"
+  },
+  {
+    "id": "G4_006",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "x^3 + 2",
+    "g_latex": "x + 2",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.2831853071795845,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Crossing at 0"
+  },
+  {
+    "id": "G4_007",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\sin(x)",
+    "g_latex": "x",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=1",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.5064537121523062,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Shell crossing at 0"
+  },
+  {
+    "id": "G4_008",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\ln(x)",
+    "g_latex": "\\frac{1}{x}",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.2705298512613767,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Transcendental crossing"
+  },
+  {
+    "id": "G4_009",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\arccos(x)",
+    "g_latex": "\\arcsin(x)",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.6634451718865546,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Inverse trig crossing"
+  },
+  {
+    "id": "G4_010",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "2x",
+    "g_latex": "x^2",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 62.831853071795855,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Crossing at 2"
+  },
+  {
+    "id": "G4_011",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "\\tan(x)",
+    "g_latex": "1",
+    "a": "0",
+    "b": "\\frac{\\pi}{3}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.4480809192195183,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "tan(x) vs 1 crossing at pi/4"
+  },
+  {
+    "id": "G4_012",
+    "category": "4.1_explicit_1_crossing",
+    "f_latex": "x^2 + 1",
+    "g_latex": "2x + 1",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 75.39822368615503,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "1_crossing"
+    ],
+    "notes": "Crossing at 2"
+  },
+  {
+    "id": "G4_013",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "\\sin(2x) + 2",
+    "g_latex": "\\cos(2x) + 2",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 35.54306350526693,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "Seed 4.2 trig 2 crossings"
+  },
+  {
+    "id": "G4_014",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^3 - 3x + 4",
+    "g_latex": "4",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 125.66370614359171,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "Seed 4.2 cubic 3 crossings"
+  },
+  {
+    "id": "G4_015",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "\\sin(3x) + 2",
+    "g_latex": "2",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 26.777675295566567,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "sin(3x)+2 vs 2"
+  },
+  {
+    "id": "G4_016",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^3 + 1",
+    "g_latex": "x + 1",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.1415926535897927,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "Crossing at 0 inside [-1,1]"
+  },
+  {
+    "id": "G4_017",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^4 - 5x^2 + 6",
+    "g_latex": "2",
+    "a": "-2.5",
+    "b": "2.5",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 305.3178761428968,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "4 crossings"
+  },
+  {
+    "id": "G4_018",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "\\cos(2x) + 3",
+    "g_latex": "3",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 37.69911184307751,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "2 crossings"
+  },
+  {
+    "id": "G4_019",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^3 - x + 2",
+    "g_latex": "2",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=3",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 94.24777960769379,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "Shell 3 crossings"
+  },
+  {
+    "id": "G4_020",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "|x| + 1",
+    "g_latex": "2",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 25.132741228718345,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "Abs 2 crossings"
+  },
+  {
+    "id": "G4_021",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^2 + 1",
+    "g_latex": "3x - 1",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 47.054076633767096,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "2 crossings at 1, 2"
+  },
+  {
+    "id": "G4_022",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "\\sin(2x) + 3",
+    "g_latex": "\\frac{7}{2}",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 43.05587544705682,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "2 crossings at pi/12, 5pi/12"
+  },
+  {
+    "id": "G4_023",
+    "category": "4.2_explicit_multi_crossing",
+    "f_latex": "x^4 + 1",
+    "g_latex": "x^2 + 1",
+    "a": "-1.5",
+    "b": "1.5",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 26.711991494077584,
+    "timeout_sec": 10.0,
+    "tags": [
+      "splitting",
+      "multi_crossing"
+    ],
+    "notes": "3 crossings -1,0,1"
+  },
+  {
+    "id": "G4_024",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "4 - x^2",
+    "g_latex": "x + 2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 67.85840131753953,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Seed 4.3 [-2, 1]"
+  },
+  {
+    "id": "G4_025",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "x",
+    "g_latex": "x^2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "2*pi/15",
+    "expected_numeric": 0.41887902047863906,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Auto [0, 1]"
+  },
+  {
+    "id": "G4_026",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "3*pi/10",
+    "expected_numeric": 0.9424777960769378,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Auto [0, 1] domain boundary"
+  },
+  {
+    "id": "G4_027",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "2 - x^2",
+    "g_latex": "0",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 18.95630053614236,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Irrational roots +-sqrt(2)"
+  },
+  {
+    "id": "G4_028",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "x^2 + 1",
+    "g_latex": "5",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 227.87018714037964,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Auto [-2, 2]"
+  },
+  {
+    "id": "G4_029",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "e^x",
+    "g_latex": "2x + 1",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.360963102597601,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Transcendental auto roots"
+  },
+  {
+    "id": "G4_030",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "\\ln(x)",
+    "g_latex": "x - 2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.793147563679302,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Transcendental ln auto"
+  },
+  {
+    "id": "G4_031",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "\\cosh(x)",
+    "g_latex": "2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 18.07862059305717,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Hyperbolic auto"
+  },
+  {
+    "id": "G4_032",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "\\frac{x^2}{x^2+1}",
+    "g_latex": "\\frac{1}{2}",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 1.1190179936374325,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Rational auto [-1, 1]"
+  },
+  {
+    "id": "G4_033",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "|x|",
+    "g_latex": "2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "32*pi/3",
+    "expected_numeric": 33.510321638291124,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Abs auto [-2, 2]"
+  },
+  {
+    "id": "G4_034",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "4x - x^2",
+    "g_latex": "x",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 42.41150082346222,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Shell auto [0, 3]"
+  },
+  {
+    "id": "G4_035",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "x^2",
+    "g_latex": "4x - 3",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 38.536869884034786,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Auto [1, 3]"
+  },
+  {
+    "id": "G4_036",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "\\sqrt{4 - x^2}",
+    "g_latex": "1",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "4*sqrt(3)*pi",
+    "expected_numeric": 21.765592370810616,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Napkin ring auto"
+  },
+  {
+    "id": "G4_037",
+    "category": "4.3_auto_2_roots",
+    "f_latex": "e^{-x}",
+    "g_latex": "2 - x^2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 11.113341979988512,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "2_roots"
+    ],
+    "notes": "Transcendental e^-x vs 2-x^2"
+  },
+  {
+    "id": "G4_038",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^3 + 3",
+    "g_latex": "x + 3",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 9.424777960769378,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "Seed 4.4 roots -1,0,1"
+  },
+  {
+    "id": "G4_039",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^3",
+    "g_latex": "x",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "8*pi/21",
+    "expected_numeric": 1.1967972013675403,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "Symmetric cubic roots -1,0,1"
+  },
+  {
+    "id": "G4_040",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^4",
+    "g_latex": "x^2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "8*pi/45",
+    "expected_numeric": 0.5585053606381853,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "Quartic roots -1,0,1"
+  },
+  {
+    "id": "G4_041",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "\\sin(x)",
+    "g_latex": "\\frac{x}{2}",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.338865382391502,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "3 transcendental roots"
+  },
+  {
+    "id": "G4_042",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "\\tanh(x)",
+    "g_latex": "\\frac{x}{2}",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.3390329488515995,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "3 tanh roots"
+  },
+  {
+    "id": "G4_043",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^3 - 4x + 5",
+    "g_latex": "5",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 251.3274122871835,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "Roots -2,0,2"
+  },
+  {
+    "id": "G4_044",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^4 - 5x^2 + 6",
+    "g_latex": "2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 134.10766046519026,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "4 roots +-1, +-2"
+  },
+  {
+    "id": "G4_045",
+    "category": "4.4_auto_3plus_roots",
+    "f_latex": "x^3 + 4",
+    "g_latex": "4x + 4",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "x=3",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 150.79644737231007,
+    "timeout_sec": 10.0,
+    "tags": [
+      "auto",
+      "multi_region"
+    ],
+    "notes": "Shell 3 roots -2,0,2"
+  },
+  {
+    "id": "G4_046",
+    "category": "4.5_tangent_even_root",
+    "f_latex": "(x - 1)^2 + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "26*pi/15",
+    "expected_numeric": 5.445427266222308,
+    "timeout_sec": 10.0,
+    "tags": [
+      "tangent"
+    ],
+    "notes": "Seed 4.5 tangent at x=1"
+  },
+  {
+    "id": "G4_047",
+    "category": "4.5_tangent_even_root",
+    "f_latex": "x^2 + 2",
+    "g_latex": "2",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": "46*pi/15",
+    "expected_numeric": 9.634217471008697,
+    "timeout_sec": 10.0,
+    "tags": [
+      "tangent"
+    ],
+    "notes": "Tangent at x=0"
+  },
+  {
+    "id": "G4_048",
+    "category": "4.5_tangent_even_root",
+    "f_latex": "x^2 + 1",
+    "g_latex": "2x",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 9.634217471008697,
+    "timeout_sec": 10.0,
+    "tags": [
+      "tangent"
+    ],
+    "notes": "Parabola tangent to 2x at x=1"
+  },
+  {
+    "id": "G4_049",
+    "category": "4.5_tangent_even_root",
+    "f_latex": "\\cos(x) + 1",
+    "g_latex": "2",
+    "a": "-\\frac{\\pi}{2}",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 12.107640388364224,
+    "timeout_sec": 10.0,
+    "tags": [
+      "tangent"
+    ],
+    "notes": "Cos tangent at x=0"
+  },
+  {
+    "id": "G4_050",
+    "category": "4.5_tangent_even_root",
+    "f_latex": "(x - 1)^4 + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "washer",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.2114058236695664,
+    "timeout_sec": 10.0,
+    "tags": [
+      "tangent"
+    ],
+    "notes": "Multiplicity-4 touch at x=1"
+  },
+  {
+    "id": "G5_001",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "2",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "12*pi",
+    "expected_numeric": 37.69911184307752,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Seed 5.1 constant union 12*pi"
+  },
+  {
+    "id": "G5_002",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "1",
+    "g_latex": "-2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.132741228718345,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Constant flipped dominance"
+  },
+  {
+    "id": "G5_003",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "1",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Equal radii"
+  },
+  {
+    "id": "G5_004",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "x + 2",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 58.64306286700947,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Linear vs -1"
+  },
+  {
+    "id": "G5_005",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "x + 1",
+    "g_latex": "-x - 1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 27.227136331111538,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Symmetric crossing"
+  },
+  {
+    "id": "G5_006",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "x^2 + 1",
+    "g_latex": "-2",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 49.846603436958056,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Equal-radius switch inside"
+  },
+  {
+    "id": "G5_007",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "3",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=1",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "8*pi",
+    "expected_numeric": 25.132741228718345,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Shifted axis y=1 crossing"
+  },
+  {
+    "id": "G5_008",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "2",
+    "g_latex": "-3",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-1",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "9*pi",
+    "expected_numeric": 28.274333882308138,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Shifted axis y=-1 crossing"
+  },
+  {
+    "id": "G5_009",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "\\sin(x) + 1",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 27.370777215993204,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Trig crossing"
+  },
+  {
+    "id": "G5_010",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "e^x",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 10.035905851886797,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Exp crossing"
+  },
+  {
+    "id": "G5_011",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "\\ln(x)",
+    "g_latex": "-1",
+    "a": "e^{-1}",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.8794583146576676,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Ln crossing"
+  },
+  {
+    "id": "G5_012",
+    "category": "5.1_self_intersect_full",
+    "f_latex": "1 - x^2",
+    "g_latex": "x^2 - 1",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "16*pi/15",
+    "expected_numeric": 3.3510321638291125,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "full"
+    ],
+    "notes": "Symmetric lens"
+  },
+  {
+    "id": "G5_013",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "x + 1",
+    "g_latex": "x - 1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 26.17993877991494,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "Seed 5.2 switch at x=1"
+  },
+  {
+    "id": "G5_014",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "x",
+    "g_latex": "-1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "10*pi/3",
+    "expected_numeric": 10.471975511965976,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "x vs -1 switch at x=1"
+  },
+  {
+    "id": "G5_015",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "\\sin(x)",
+    "g_latex": "-0.5",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.472684690296229,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "Sin vs -0.5"
+  },
+  {
+    "id": "G5_016",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "\\sin(x)",
+    "g_latex": "\\cos(x)",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 7.179790080657028,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "Crosses x-axis at pi/2"
+  },
+  {
+    "id": "G5_017",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "2x",
+    "g_latex": "x - 1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 33.04490050442597,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "Partial below axis"
+  },
+  {
+    "id": "G5_018",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "x^2 + 1",
+    "g_latex": "x - 1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 42.09734155810323,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "g crosses axis at x=1"
+  },
+  {
+    "id": "G5_019",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "x",
+    "g_latex": "-1",
+    "a": "-1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": null,
+    "expected_numeric": 12.566370614359172,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "f crosses axis at x=0"
+  },
+  {
+    "id": "G5_020",
+    "category": "5.2_self_intersect_partial",
+    "f_latex": "x^2",
+    "g_latex": "-1",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "envelope",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "partial"
+    ],
+    "notes": "g=-1 dominates everywhere on [-1,1]"
+  },
+  {
+    "id": "G5_021",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 36.128315516282626,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Seed 5.3 vertical overlap"
+  },
+  {
+    "id": "G5_022",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "1 - x^2",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 3.1415926535897936,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Symmetric vertical crossing"
+  },
+  {
+    "id": "G5_023",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "x + 2",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 12.566370614359172,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Linear vertical crossing"
+  },
+  {
+    "id": "G5_024",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "3",
+    "g_latex": "1",
+    "a": "-1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 31.41592653589793,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Constant vertical crossing"
+  },
+  {
+    "id": "G5_025",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "\\cos(x)",
+    "g_latex": "0",
+    "a": "-\\frac{\\pi}{4}",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.235548824707991,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Cos vertical crossing"
+  },
+  {
+    "id": "G5_026",
+    "category": "5.3_self_intersect_vertical",
+    "f_latex": "4 - (x-1)^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "x=1",
+    "expected_status": "warning_self_intersect",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 36.12831551628262,
+    "timeout_sec": 5.0,
+    "tags": [
+      "self_intersect",
+      "vertical"
+    ],
+    "notes": "Shifted x=1 vertical crossing"
+  },
+  {
+    "id": "G5_027",
+    "category": "5.4_degenerate",
+    "f_latex": "\\sin^2(x) + \\cos^2(x)",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "0",
+    "expected_numeric": 0.0,
+    "timeout_sec": 5.0,
+    "tags": [
+      "degenerate",
+      "identical_explicit"
+    ],
+    "notes": "f == g explicitly should give V=0"
+  },
+  {
+    "id": "G5_028",
+    "category": "5.4_degenerate",
+    "f_latex": "x",
+    "g_latex": "0",
+    "a": "1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 5.0,
+    "tags": [
+      "degenerate",
+      "zero_width"
+    ],
+    "notes": "a == b rejected by BoundResolutionError"
+  },
+  {
+    "id": "G5_029",
+    "category": "5.4_degenerate",
+    "f_latex": "x",
+    "g_latex": "0",
+    "a": "2",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 5.0,
+    "tags": [
+      "degenerate",
+      "reversed_bounds"
+    ],
+    "notes": "a > b rejected by BoundResolutionError"
+  },
+  {
+    "id": "G5_030",
+    "category": "5.4_degenerate",
+    "f_latex": "0",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "0",
+    "expected_numeric": 0.0,
+    "timeout_sec": 5.0,
+    "tags": [
+      "degenerate",
+      "zero_zero"
+    ],
+    "notes": "f=0, g=0 explicitly should give V=0"
+  },
+  {
+    "id": "G6_001",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.07404804896930609,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Seed 6.1 (Pappus ref=0.074048)"
+  },
+  {
+    "id": "G6_002",
+    "category": "6_oblique_pappus",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.6664324407237548,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Parabola around y=x (Pappus ref=0.666432)"
+  },
+  {
+    "id": "G6_003",
+    "category": "6_oblique_pappus",
+    "f_latex": "2",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 8.885765876316732,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Rect around y=-x (Pappus ref=8.885766)"
+  },
+  {
+    "id": "G6_004",
+    "category": "6_oblique_pappus",
+    "f_latex": "x^2 + 1",
+    "g_latex": "1",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=2x-5",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 31.471169995062457,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Quad around y=2x-5 (Pappus ref=31.471170)"
+  },
+  {
+    "id": "G6_005",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "4",
+    "bound_mode": "explicit",
+    "axis": "x+y=10",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 162.31332334071897,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Sqrt around x+y=10 (Pappus ref=162.313323)"
+  },
+  {
+    "id": "G6_006",
+    "category": "6_oblique_pappus",
+    "f_latex": "e^x",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=-x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 7.096457083218908,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Exp around y=-x (Pappus ref=7.096457)"
+  },
+  {
+    "id": "G6_007",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\sin(x) + 3",
+    "g_latex": "3",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.190870064649168,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Sine around y=x (Pappus ref=16.190870)"
+  },
+  {
+    "id": "G6_008",
+    "category": "6_oblique_pappus",
+    "f_latex": "x^3",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=x+1",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.4654448792356384,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Cubic vs quad around y=x+1 (Pappus ref=0.465445)"
+  },
+  {
+    "id": "G6_009",
+    "category": "6_oblique_pappus",
+    "f_latex": "4",
+    "g_latex": "2",
+    "a": "1",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=-x+1",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 71.08612701053386,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Square around y=-x+1 (Pappus ref=71.086127)"
+  },
+  {
+    "id": "G6_010",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=x+2",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 16.60804338838988,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Ln around y=x+2 (Pappus ref=16.608043)"
+  },
+  {
+    "id": "G6_011",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=-2x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 6.322333257936654,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "1/x around y=-2x (Pappus ref=6.322333)"
+  },
+  {
+    "id": "G6_012",
+    "category": "6_oblique_pappus",
+    "f_latex": "x^2 + 2",
+    "g_latex": "x + 2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=3x-4",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 1.622649416746697,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Quad vs linear around y=3x-4 (Pappus ref=1.622649)"
+  },
+  {
+    "id": "G6_013",
+    "category": "6_oblique_pappus",
+    "f_latex": "1",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=1-x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.6582048797271655,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Right triangle around hypotenuse (Pappus ref=0.658205)"
+  },
+  {
+    "id": "G6_014",
+    "category": "6_oblique_pappus",
+    "f_latex": "2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=x+4",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 71.08612701053386,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Square symmetry (Pappus ref=71.086127)"
+  },
+  {
+    "id": "G6_015",
+    "category": "6_oblique_pappus",
+    "f_latex": "x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=2x+1",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.80992589241629,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Triangle cone symmetry (Pappus ref=2.809926)"
+  },
+  {
+    "id": "G6_016",
+    "category": "6_oblique_pappus",
+    "f_latex": "3 - x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=-x-1",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 59.97891966513795,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Triangle offset (Pappus ref=59.978920)"
+  },
+  {
+    "id": "G6_017",
+    "category": "6_oblique_pappus",
+    "f_latex": "2 - x",
+    "g_latex": "x",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=x+2",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.923843917544487,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Triangle around y=x+2 (Pappus ref=5.923844)"
+  },
+  {
+    "id": "G6_018",
+    "category": "6_oblique_pappus",
+    "f_latex": "4 - x^2",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 81.63258262425686,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Oblique axis cuts region (Pappus ref=81.632583)"
+  },
+  {
+    "id": "G6_019",
+    "category": "6_oblique_pappus",
+    "f_latex": "x + 1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=2x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 14.569986108825207,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Oblique axis cuts region (Pappus ref=14.569986)"
+  },
+  {
+    "id": "G6_020",
+    "category": "6_oblique_pappus",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0.5x",
+    "expected_status": "unsupported",
+    "expected_method": "pappus",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.413821270373381,
+    "timeout_sec": 5.0,
+    "tags": [
+      "oblique",
+      "unsupported"
+    ],
+    "notes": "Oblique axis cuts sine (Pappus ref=4.413821)"
+  },
+  {
+    "id": "G7_001",
+    "category": "7.1_improper_convergent",
+    "f_latex": "e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948966,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "Seed 7.1 exp(-x)"
+  },
+  {
+    "id": "G7_002",
+    "category": "7.1_improper_convergent",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi",
+    "expected_numeric": 3.141592653589793,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "Seed 7.1 Gabriel's Horn"
+  },
+  {
+    "id": "G7_003",
+    "category": "7.1_improper_convergent",
+    "f_latex": "e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "Seed 7.1 infinite shell"
+  },
+  {
+    "id": "G7_004",
+    "category": "7.1_improper_convergent",
+    "f_latex": "e^{-2x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi/4",
+    "expected_numeric": 0.7853981633974483,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "exp(-2x) [0, inf)"
+  },
+  {
+    "id": "G7_005",
+    "category": "7.1_improper_convergent",
+    "f_latex": "\\frac{1}{x^2}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi/3",
+    "expected_numeric": 1.0471975511965979,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "1/x^2 [1, inf)"
+  },
+  {
+    "id": "G7_006",
+    "category": "7.1_improper_convergent",
+    "f_latex": "\\frac{1}{x^2 + 1}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi**2/4",
+    "expected_numeric": 2.4674011002723395,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "Lorentzian [0, inf)"
+  },
+  {
+    "id": "G7_007",
+    "category": "7.1_improper_convergent",
+    "f_latex": "e^{x}",
+    "g_latex": "0",
+    "a": "-\\infty",
+    "b": "0",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948966,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "(-inf, 0]"
+  },
+  {
+    "id": "G7_008",
+    "category": "7.1_improper_convergent",
+    "f_latex": "x e^{-x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": "4*pi",
+    "expected_numeric": 12.566370614359172,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "infinite_bound",
+      "unsupported"
+    ],
+    "notes": "Shell [0, inf)"
+  },
+  {
+    "id": "G7_009",
+    "category": "7.2_improper_divergent",
+    "f_latex": "\\frac{1}{\\sqrt{x}}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "divergent",
+      "unsupported"
+    ],
+    "notes": "Seed 7.2 divergent"
+  },
+  {
+    "id": "G7_010",
+    "category": "7.2_improper_divergent",
+    "f_latex": "\\frac{1}{x^{1/3}}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "divergent",
+      "unsupported"
+    ],
+    "notes": "Divergent x^-1/3"
+  },
+  {
+    "id": "G7_011",
+    "category": "7.2_improper_divergent",
+    "f_latex": "1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "divergent",
+      "unsupported"
+    ],
+    "notes": "Divergent constant"
+  },
+  {
+    "id": "G7_012",
+    "category": "7.2_improper_divergent",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "\\infty",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "unsupported",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "improper",
+      "divergent",
+      "unsupported"
+    ],
+    "notes": "Divergent shell 1/x"
+  },
+  {
+    "id": "G7_013",
+    "category": "7.3_integrable_singularity",
+    "f_latex": "x^{-1/4}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179592,
+    "timeout_sec": 10.0,
+    "tags": [
+      "singularity",
+      "integrable"
+    ],
+    "notes": "Seed 7.3 integrable pole at 0"
+  },
+  {
+    "id": "G7_014",
+    "category": "7.3_integrable_singularity",
+    "f_latex": "x^{-1/3}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi",
+    "expected_numeric": 9.424777960769372,
+    "timeout_sec": 10.0,
+    "tags": [
+      "singularity",
+      "integrable"
+    ],
+    "notes": "Integrable x^-1/3 at 0"
+  },
+  {
+    "id": "G7_015",
+    "category": "7.3_integrable_singularity",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179582,
+    "timeout_sec": 10.0,
+    "tags": [
+      "singularity",
+      "integrable"
+    ],
+    "notes": "Log singularity at x=0"
+  },
+  {
+    "id": "G7_016",
+    "category": "7.3_integrable_singularity",
+    "f_latex": "(1 - x)^{-1/4}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307180002,
+    "timeout_sec": 10.0,
+    "tags": [
+      "singularity",
+      "integrable"
+    ],
+    "notes": "Singularity at x=1"
+  },
+  {
+    "id": "G7_017",
+    "category": "7.3_integrable_singularity",
+    "f_latex": "x^{-1/2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x=0",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "4*pi/3",
+    "expected_numeric": 4.18879020478639,
+    "timeout_sec": 10.0,
+    "tags": [
+      "singularity",
+      "integrable"
+    ],
+    "notes": "Shell of x^-1/2 on [0,1]"
+  },
+  {
+    "id": "G7_018",
+    "category": "7.4_non_elementary",
+    "f_latex": "e^{-x^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 1.8791248171159172,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Seed 7.4 Gaussian"
+  },
+  {
+    "id": "G7_019",
+    "category": "7.4_non_elementary",
+    "f_latex": "\\frac{\\sin(x)}{x}",
+    "g_latex": "0",
+    "a": "\\frac{\\pi}{6}",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.222121573333238,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Seed 7.4 sinc"
+  },
+  {
+    "id": "G7_020",
+    "category": "7.4_non_elementary",
+    "f_latex": "\\sqrt{1 + x^3}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.7853981633974483,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Seed 7.4 elliptic"
+  },
+  {
+    "id": "G7_021",
+    "category": "7.4_non_elementary",
+    "f_latex": "\\sin(x^2)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\sqrt{\\pi}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.1044752207664135,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Fresnel sin(x^2)"
+  },
+  {
+    "id": "G7_022",
+    "category": "7.4_non_elementary",
+    "f_latex": "x^x",
+    "g_latex": "0",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 15.42573316862115,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "x^x [1, 2]"
+  },
+  {
+    "id": "G7_023",
+    "category": "7.4_non_elementary",
+    "f_latex": "e^{x^2}",
+    "g_latex": "1",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 4.286558325798841,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Dawson exp(x^2)"
+  },
+  {
+    "id": "G7_024",
+    "category": "7.4_non_elementary",
+    "f_latex": "\\cos(e^x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.6707466223588894,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "cos(e^x)"
+  },
+  {
+    "id": "G7_025",
+    "category": "7.4_non_elementary",
+    "f_latex": "\\frac{e^x}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 29.66688035889245,
+    "timeout_sec": 10.0,
+    "tags": [
+      "non_elementary",
+      "numeric_fallback"
+    ],
+    "notes": "Ei integral exp(x)/x"
+  },
+  {
+    "id": "G8_001",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "2x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "32*pi/3",
+    "expected_numeric": 33.51032163829113,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "2x"
+  },
+  {
+    "id": "G8_002",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "3x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "9*pi/5",
+    "expected_numeric": 5.654866776461628,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "3x^2"
+  },
+  {
+    "id": "G8_003",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "x\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 13.76744740539473,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "x\\sin(x)"
+  },
+  {
+    "id": "G8_004",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "x e^{-2x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 0.07479903306460414,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "x e^-2x"
+  },
+  {
+    "id": "G8_005",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "(x+1)(x+2)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "481*pi/30",
+    "expected_numeric": 50.37020221255636,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "Product of binomials"
+  },
+  {
+    "id": "G8_006",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "\\pi x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi**3/3",
+    "expected_numeric": 10.335425560099939,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "pi * x"
+  },
+  {
+    "id": "G8_007",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "2\\sqrt{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi",
+    "expected_numeric": 6.283185307179586,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "2*sqrt(x)"
+  },
+  {
+    "id": "G8_008",
+    "category": "8.1_parser_implicit_mult",
+    "f_latex": "x\\ln(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 11.452581144417957,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "implicit_mult"
+    ],
+    "notes": "x*ln(x)"
+  },
+  {
+    "id": "G8_009",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\frac{1}{\\sqrt{1 - x^2}}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{1}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*log(3)/2",
+    "expected_numeric": 1.725696147611601,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "Nested frac + sqrt"
+  },
+  {
+    "id": "G8_010",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\frac{x^2 + 1}{x + 1}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 2.47606475030654,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "Rational frac"
+  },
+  {
+    "id": "G8_011",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\left(x + 1\\right)^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "31*pi/5",
+    "expected_numeric": 19.477874452256717,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "\\left \\right"
+  },
+  {
+    "id": "G8_012",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\sqrt[3]{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi/5",
+    "expected_numeric": 1.8849555921538756,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "\\sqrt[3]{x}"
+  },
+  {
+    "id": "G8_013",
+    "category": "8.2_parser_nested",
+    "f_latex": "e^{2x - 1}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 5.697059006443938,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "Nested exp brace"
+  },
+  {
+    "id": "G8_014",
+    "category": "8.2_parser_nested",
+    "f_latex": "2^{x}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "15*pi/(2*log(2))",
+    "expected_numeric": 33.99270106370395,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "2^x"
+  },
+  {
+    "id": "G8_015",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\frac{\\sin(x)}{2 + \\cos(x)}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 1.5268331144387541,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "Trig fraction"
+  },
+  {
+    "id": "G8_016",
+    "category": "8.2_parser_nested",
+    "f_latex": "\\displaystyle \\left|x - 1\\right|",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*pi/3",
+    "expected_numeric": 2.0943951023931957,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "nested"
+    ],
+    "notes": "Display + abs bars"
+  },
+  {
+    "id": "G8_017",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\sin^2 x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2/8",
+    "expected_numeric": 3.7011016504085097,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\sin^2 x no parens"
+  },
+  {
+    "id": "G8_018",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\sin^2(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2/16",
+    "expected_numeric": 1.8505508252042546,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\sin^2(x) half-arch"
+  },
+  {
+    "id": "G8_019",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\cos^3(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "5*pi**2/32",
+    "expected_numeric": 1.5421256876702125,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\cos^3(x)"
+  },
+  {
+    "id": "G8_020",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\ln x",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(-2 + E)",
+    "expected_numeric": 2.25654891549398,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\ln x no parens"
+  },
+  {
+    "id": "G8_021",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\log(x)",
+    "g_latex": "0",
+    "a": "1",
+    "b": "10",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 14.794139649891328,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\log(x) base-10 convention"
+  },
+  {
+    "id": "G8_022",
+    "category": "8.3_parser_fn_notation",
+    "f_latex": "\\exp(-x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(1 - exp(-2))/2",
+    "expected_numeric": 1.3582121610010784,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "fn_notation"
+    ],
+    "notes": "\\exp(-x)"
+  },
+  {
+    "id": "G8_023",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\frac{\\pi}{2}",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi**2/4",
+    "expected_numeric": 2.4674011002723395,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Bound \\frac{\\pi}{2}"
+  },
+  {
+    "id": "G8_024",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "\\cos(x) + 1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2\\pi",
+    "bound_mode": "explicit",
+    "axis": "y = 0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi**2",
+    "expected_numeric": 29.608813203268074,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Bound 2\\pi & 'y = 0'"
+  },
+  {
+    "id": "G8_025",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\sqrt{2}",
+    "bound_mode": "explicit",
+    "axis": "x-axis",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "2*sqrt(2)*pi/3",
+    "expected_numeric": 2.9619219587722445,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Bound \\sqrt{2} & 'x-axis'"
+  },
+  {
+    "id": "G8_026",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "e^x",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\ln(2)",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "3*pi/2",
+    "expected_numeric": 4.71238898038469,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Bound \\ln(2)"
+  },
+  {
+    "id": "G8_027",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "e^2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": "pi*(1 - exp(-2))",
+    "expected_numeric": 2.716424322002157,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Bound e^2"
+  },
+  {
+    "id": "G8_028",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y-axis",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": "pi/2",
+    "expected_numeric": 1.5707963267948968,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "'y-axis' alias"
+  },
+  {
+    "id": "G8_029",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "\\sqrt{x}",
+    "g_latex": "x^2",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "x = -\\frac{1}{2}",
+    "expected_status": "ok",
+    "expected_method": "shell",
+    "expected_exact_sympy": null,
+    "expected_numeric": 1.9896753472735356,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Axis x = -1/2"
+  },
+  {
+    "id": "G8_030",
+    "category": "8.4_parser_bounds_axes",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y = \\pi",
+    "expected_status": "ok",
+    "expected_method": "disk",
+    "expected_exact_sympy": null,
+    "expected_numeric": 34.54361540381276,
+    "timeout_sec": 5.0,
+    "tags": [
+      "parser",
+      "bounds_axes"
+    ],
+    "notes": "Axis y = \\pi"
+  },
+  {
+    "id": "G9_001",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\sqrt{-x}",
+    "g_latex": "0",
+    "a": "1",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "sqrt(-x) on [1, 2]"
+  },
+  {
+    "id": "G9_002",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\ln(x)",
+    "g_latex": "0",
+    "a": "-2",
+    "b": "-1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "ln(x) on [-2, -1]"
+  },
+  {
+    "id": "G9_003",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\frac{1}{x}",
+    "g_latex": "0",
+    "a": "-1",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "Pole 1/x on [-1, 1]"
+  },
+  {
+    "id": "G9_004",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\arcsin(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "arcsin(x) outside [-1, 1]"
+  },
+  {
+    "id": "G9_005",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\tan(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "tan(x) pole at pi/2"
+  },
+  {
+    "id": "G9_006",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\sqrt{1 - x^2}",
+    "g_latex": "0",
+    "a": "2",
+    "b": "3",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "sqrt(1-x^2) on [2, 3]"
+  },
+  {
+    "id": "G9_007",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\frac{1}{(x-1)^2}",
+    "g_latex": "0",
+    "a": "0",
+    "b": "2",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "Pole at x=1"
+  },
+  {
+    "id": "G9_008",
+    "category": "9.1_domain_violation",
+    "f_latex": "\\sec(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "\\pi",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.1_domain_violation"
+    ],
+    "notes": "sec(x) pole at pi/2"
+  },
+  {
+    "id": "G9_009",
+    "category": "9.2_syntax_error",
+    "f_latex": "",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Empty f(x)"
+  },
+  {
+    "id": "G9_010",
+    "category": "9.2_syntax_error",
+    "f_latex": "\\frac{1}{x+1",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Missing closing brace"
+  },
+  {
+    "id": "G9_011",
+    "category": "9.2_syntax_error",
+    "f_latex": "(x+1))",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Extra closing paren"
+  },
+  {
+    "id": "G9_012",
+    "category": "9.2_syntax_error",
+    "f_latex": "\\foo(x)",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Unknown command \\foo"
+  },
+  {
+    "id": "G9_013",
+    "category": "9.2_syntax_error",
+    "f_latex": "x^2 + y^2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Multiple variables x and y"
+  },
+  {
+    "id": "G9_014",
+    "category": "9.2_syntax_error",
+    "f_latex": "x + * 2",
+    "g_latex": "0",
+    "a": "0",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Dangling operator"
+  },
+  {
+    "id": "G9_015",
+    "category": "9.2_syntax_error",
+    "f_latex": "x",
+    "g_latex": "0",
+    "a": "abc",
+    "b": "1",
+    "bound_mode": "explicit",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.2_syntax_error"
+    ],
+    "notes": "Non-numeric bound abc"
+  },
+  {
+    "id": "G9_016",
+    "category": "9.3_auto_unbounded",
+    "f_latex": "e^x",
+    "g_latex": "x",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.3_auto_unbounded"
+    ],
+    "notes": "0 roots"
+  },
+  {
+    "id": "G9_017",
+    "category": "9.3_auto_unbounded",
+    "f_latex": "x^3",
+    "g_latex": "2",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.3_auto_unbounded"
+    ],
+    "notes": "Only 1 real root"
+  },
+  {
+    "id": "G9_018",
+    "category": "9.3_auto_unbounded",
+    "f_latex": "\\sin(x)",
+    "g_latex": "0",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.3_auto_unbounded"
+    ],
+    "notes": "Infinitely many intersections"
+  },
+  {
+    "id": "G9_019",
+    "category": "9.3_auto_unbounded",
+    "f_latex": "x^2 + 1",
+    "g_latex": "0",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.3_auto_unbounded"
+    ],
+    "notes": "0 real intersections"
+  },
+  {
+    "id": "G9_020",
+    "category": "9.3_auto_unbounded",
+    "f_latex": "x^2",
+    "g_latex": "0",
+    "a": null,
+    "b": null,
+    "bound_mode": "auto",
+    "axis": "y=0",
+    "expected_status": "error",
+    "expected_method": "none",
+    "expected_exact_sympy": null,
+    "expected_numeric": null,
+    "timeout_sec": 10.0,
+    "tags": [
+      "error",
+      "9.3_auto_unbounded"
+    ],
+    "notes": "Only 1 tangent root"
+  }
+]
