@@ -1,0 +1,9 @@
+sympy>=1.13
+latex2sympy2-extended
+lark>=1.1
+numpy>=1.26
+scipy>=1.12
+streamlit>=1.38
+plotly>=5.20
+matplotlib>=3.8
+pytest>=8.0
